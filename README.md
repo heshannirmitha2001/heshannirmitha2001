@@ -204,25 +204,23 @@ Investigating how controlled audio augmentation strategies can improve the gener
 
 ---
 
+
 ## 06 — GitHub Analytics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=heshannirmitha2001&show_icons=true&hide_border=true&bg_color=0F172A&title_color=93C5FD&icon_color=60A5FA&text_color=E2E8F0&ring_color=3B82F6" alt="GitHub Statistics"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=heshannirmitha2001&layout=compact&hide_border=true&bg_color=0F172A&title_color=93C5FD&text_color=E2E8F0" alt="Most Used Languages"/>
+<img width="65%" src="https://streak-stats.demolab.com?user=heshannirmitha2001&hide_border=true&background=0F172A&ring=3B82F6&fire=60A5FA&currStreakLabel=93C5FD&currStreakNum=F1F5F9&sideNums=E2E8F0&sideLabels=93C5FD&dates=94A3B8" alt="GitHub Contribution Streak"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=heshannirmitha2001&hide_border=true&background=0F172A&ring=3B82F6&fire=60A5FA&currStreakLabel=93C5FD&currStreakNum=F1F5F9&sideNums=E2E8F0&sideLabels=93C5FD&dates=94A3B8" alt="GitHub Contribution Streak"/>
-
-<br/><br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=heshannirmitha2001&bg_color=0F172A&color=93C5FD&line=3B82F6&point=E2E8F0&area=true&area_color=1E3A8A&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity"/>
+<a href="https://github.com/heshannirmitha2001?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_My_Repositories-172554?style=for-the-badge&logo=github&logoColor=93C5FD" alt="Explore Repositories"/>
+</a>
 
 </div>
 
 ---
+
 
 <div align="center">
 
